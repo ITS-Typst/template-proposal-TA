@@ -66,6 +66,8 @@ references/
 Struktur **bilingual** — field teks berpasangan `id`/`en`:
 
 ```yaml
+print-ready: true                  # true: margin cermin + halaman kosong; false: soft copy
+
 kode-mk: "EF234702"
 
 judul: { id: "...", en: "..." }

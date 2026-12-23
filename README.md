@@ -105,6 +105,16 @@ tanggal: "1"
 
 > Field `ko-pembimbing` boleh array kosong `[]` jika tidak ada.
 
+### Mode Cetak (`print-ready`)
+
+Diatur di `data.yaml`:
+
+| | `print-ready: true` (default) | `print-ready: false` |
+|---|---|---|
+| Margin | Cermin: sisi jilid (3 cm) selalu di dalam | Tetap: kiri 3 cm, kanan 2 cm |
+| Halaman kosong | Setiap bagian mulai di halaman ganjil | Tidak ada |
+| Cocok untuk | Cetak bolak-balik dan jilid | Soft copy |
+
 ### 2. Tulis Konten
 
 | Yang diubah | File |
