@@ -1247,7 +1247,7 @@
     <group delimiter="-" prefix="(" suffix=")">
       <choose>
         <if variable="issued">
-          <group delimiter=", ">
+          <group>
             <group>
               <text macro="date-issued-year"/>
               <text variable="year-suffix"/>
@@ -1382,8 +1382,9 @@
     </date>
   </macro>
   <macro name="date-issued-month-day">
+    <!-- Comma lives on the month date-part's prefix (not an outer group delimiter) so it only appears when `issued` actually has a month; otherwise this macro renders empty with no dangling ", ". -->
     <date variable="issued">
-      <date-part name="month"/>
+      <date-part name="month" prefix=", "/>
       <date-part name="day" prefix=" "/>
     </date>
   </macro>
