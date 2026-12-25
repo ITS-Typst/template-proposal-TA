@@ -130,6 +130,13 @@ typst watch main.typ
 
 > Jika menggunakan VSCode + ekstensi Tinymist, preview sudah real-time otomatis tanpa perlu menjalankan `watch` secara manual. `watch` berguna jika bekerja di luar VSCode (terminal, editor lain, dsb).
 
+## Sitasi dan Daftar Pustaka
+
+Format sitasi diatur oleh `template/its-apa.csl`: APA edisi ke-7 sesuai pedoman Tugas Akhir ITS 2022, dalam bahasa Indonesia ("dkk.", "dan"). Berkas ini turunan dari style APA milik [citation-style-language/styles](https://github.com/citation-style-language/styles) dan berlisensi CC BY-SA 3.0.
+
+- Sitasi dalam kurung: `@kunci-sitasi`
+- Sitasi naratif: `#cite(<kunci-sitasi>, form: "prose")`
+
 ## Helper Functions
 
 Template menyediakan beberapa fungsi pembantu yang sudah di-import otomatis di setiap bab:

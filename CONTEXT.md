@@ -101,7 +101,7 @@ tanggal: "..."
 | `#kode-semu(...)` | Blok pseudocode/algoritma → masuk Daftar Kode Semu |
 | `#timeline-table(...)` | Tabel jadwal (Gantt-style) — cocok untuk BAB 3 Metodologi (rencana kegiatan) |
 | `#allow-table-break[...]` | Tabel panjang yang boleh terpotong antar halaman |
-| `@kunci-sitasi` | Sitasi pustaka dari `daftar-pustaka.bib` |
+| `@kunci-sitasi` | Sitasi pustaka dari `daftar-pustaka.bib`, format `template/its-apa.csl` |
 
 ## 6. Urutan halaman & penomoran
 
