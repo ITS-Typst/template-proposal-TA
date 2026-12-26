@@ -3,6 +3,10 @@
 # Edit file ini saja untuk menyesuaikan template
 # ============================================================
 
+# true  : siap cetak bolak-balik (margin cermin, bagian mulai di halaman ganjil)
+# false : soft copy (margin tetap, tanpa halaman kosong)
+print-ready: true
+
 kode-mk: "EF234702"
 
 judul:
